@@ -1,0 +1,7 @@
+[
+  { "id": "income",     "label": "Income Potential",       "iconKey": "TrendingUp" },
+  { "id": "procedures", "label": "Procedure Exposure",     "iconKey": "Activity"   },
+  { "id": "workLife",   "label": "Work-Life Balance",      "iconKey": "Heart"      },
+  { "id": "superSpec",  "label": "Super-Specialty Options","iconKey": "Award"      },
+  { "id": "prestige",   "label": "Prestige/Recognition",   "iconKey": "BookOpen"   }
+]

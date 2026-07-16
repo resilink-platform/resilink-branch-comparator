@@ -1,0 +1,82 @@
+{
+  "orthopedics": {
+    "insight": "Spine surgery and joint replacement generate highest revenue per procedure. Sports medicine and arthroscopy attract younger patient demographics with better payment capacity and lower litigation risk.",
+    "shadow_reality": "Surgical excellence now shares the stage with legal defensibility. Every implant choice, every consent form, every complication carries litigation weight in an era where patient expectations are shaped by social media perfection. The courtroom has become orthopedics' second theater—one where technical brilliance alone offers no immunity."
+  },
+  "radiology": {
+    "insight": "Interventional radiology procedures generate higher revenue than diagnostic reporting, but require additional fellowship training. Private scan center partnerships can multiply income potential in tier-2 cities where corporate penetration remains limited.",
+    "shadow_reality": "You are training for a profession at the intersection of human expertise and algorithmic displacement. Deep learning models already surpass human radiologists in specific pattern recognition tasks. Your defensible competitive advantage narrows to three domains: interventional procedures requiring manual dexterity, clinical synthesis that integrates imaging with patient context, and complex case interpretation where uncertainty demands judgment. The diagnostic commodity phase has begun."
+  },
+  "general-surgery": {
+    "insight": "Surgical oncology, GI surgery, and bariatric surgery offer super-specialty pathways with distinct practice identities. Laparoscopic expertise has become baseline expectation rather than differentiator in urban markets.",
+    "shadow_reality": "Fragmentation redefines the generalist. Minimally invasive techniques and organ-specific super-specializations (GI surgery, surgical oncology, breast surgery) splinter traditional scope. The \"general\" surgeon increasingly functions as an emergency safety net and training platform rather than a comprehensive practice model. Super-specialization becomes the expected trajectory, not an optional enhancement."
+  },
+  "dermatology": {
+    "insight": "Cosmetic dermatology revenue can eclipse clinical dermatology within five years of practice. Medical dermatology (psoriasis, eczema management) builds steady patient retention that cosmetic work alone cannot achieve.",
+    "shadow_reality": "Clinical dermatology meets influencer economics. A plastic surgeon with better Instagram content captures patients seeking Botox. A general physician with weekend certification offers fillers at competitive rates. Your MD degree establishes medical legitimacy, but patient acquisition operates on social proof algorithms and Google My Business ratings. The practice of dermatology now includes the practice of digital marketing as core competency."
+  },
+  "anesthesia": {
+    "insight": "Critical care anesthesiology and pain management clinics offer differentiation from routine operative anesthesia. The specialty has lowest emergency call burden among surgical branches, enabling structured lifestyle planning.",
+    "shadow_reality": "The economics of substitution are inevitable. When a BSc technician can deliver routine anesthesia at one-fifth your cost, hospitals optimize accordingly. Your MD becomes a credential for complexity—the difficult airway, the hemodynamically unstable patient, the ICU borderline case. You are being repositioned from procedural volume to crisis management. The question is whether critical care compensation models will reflect this value shift."
+  },
+  "pediatrics": {
+    "insight": "NICU expertise commands premium compensation in corporate hospital models. Pediatric sub-specialties (cardiology, neurology, gastroenterology) create defensible niches in metro markets despite overall demographic trends.",
+    "shadow_reality": "You are entering a specialty facing structural demand contraction. India crossed the replacement fertility threshold—fewer children are born each year. Corporate hospital pediatrics consolidates with family medicine to maintain volume. The general pediatrician role is being compressed from both sides: primary care shifts to general practitioners, complex cases require NICU/PICU subspecialists. The middle is hollowing out."
+  },
+  "ophthalmology": {
+    "insight": "Retina and oculoplasty sub-specialties command higher consultation fees than general ophthalmology. Pediatric ophthalmology has lower competition but requires patience-intensive practice building.",
+    "shadow_reality": "Volume-based models challenge independent practice viability. Large eye care chains achieve per-unit cost advantages in cataract surgery that solo practitioners cannot match. Refractive surgery pricing follows consumer electronics dynamics—declining margins, package bundling, promotional financing. Sustainable differentiation requires sub-specialty depth (retina, glaucoma, oculoplasty) and institutional affiliations that provide case complexity."
+  },
+  "ent": {
+    "insight": "Cochlear implant surgery, skull base surgery, and head-neck oncology require fellowship training but create specialized practice identities. Voice clinics serve professional voice users (teachers, singers) with recurring consultation needs.",
+    "shadow_reality": "Procedural commoditization reshapes revenue architecture. Corporate consolidation in high-volume procedures like cochlear implants compresses margins through bulk negotiations. The specialty's growth frontier—voice medicine, sleep surgery—requires entrepreneurial skill sets beyond clinical training. Differentiation emerges from business model innovation, not surgical technique alone."
+  },
+  "obgyn": {
+    "insight": "Gynec oncology and reproductive medicine offer super-specialty differentiation. High-risk obstetrics in tertiary centers provides case complexity and teaching opportunities that general practice lacks.",
+    "shadow_reality": "High-stakes medicine meets high-stakes liability. Every delivery carries binary outcome visibility—mother and child—with social media amplifying adverse events into reputation-defining moments. Rising cesarean rates attract regulatory scrutiny and consumer activism, while malpractice premiums and defensive protocols compress clinical autonomy. Excellence is expected; complications are litigated."
+  },
+  "medicine": {
+    "insight": "DM pathways (Cardiology, Gastroenterology, Nephrology) transform earning potential and practice models. General medicine serves as foundation, but super-specialization has become the competitive standard in metro practice.",
+    "shadow_reality": "The specialist identity paradox: AYUSH practitioners legally prescribing allopathic medications under NMC bridge course frameworks blur professional boundaries in patient perception. Your MD credential competes not with clinical skill alone, but with undifferentiated market positioning where \"doctor\" has become a diluted title across systems of medicine."
+  },
+  "psychiatry": {
+    "insight": "De-addiction centers and corporate employee wellness programs create B2B revenue streams beyond individual consultation models. Telepsychiatry reduces geographic constraints on practice expansion.",
+    "shadow_reality": "Regulatory promises meet implementation gaps. Mental Health Care Act 2017 mandates insurance parity, yet policy exclusions through technical clauses persist. The profession navigates dual challenges: social stigma channeling patients toward unregulated counselors, and reimbursement structures that favor brief interventions over depth. Metro concentration limits geographic scalability of evidence-based practice."
+  },
+  "emergency-medicine": {
+    "insight": "Critical care training combined with EM creates dual expertise valuable in ICU-EM hybrid roles. Trauma surgery collaboration in tertiary centers provides procedure exposure that general EM lacks.",
+    "shadow_reality": "Institutional variance defines career structure. Emergency Medicine's recognition as a distinct specialty remains incomplete with limited dedicated training seats. Emergency departments often rely on rotating residents from other disciplines, creating role ambiguity and institutional dependence. Career progression lacks standardized pathways—your professional identity is shaped by where you practice, not what you trained for."
+  },
+  "pulmonary-medicine": {
+    "insight": "DM Pulmonary Medicine and Critical Care creates a dual-competency credential that ICU-dependent hospitals actively seek. Post-COVID infrastructure build-out expanded bronchoscopy suites and ventilator management demands in corporate chains—positions that carry premium billing codes unavailable to general medicine.",
+    "shadow_reality": "Pulmonary Medicine's career trajectory bifurcates sharply at the DM level. Without critical care subspecialization, the general pulmonologist is caught between intensivists who own the ICU and physicians who manage stable COPD in outpatient. Corporate hospitals hire critical care fellows, not general pulmonologists, when expansion-hiring. Independent bronchoscopy practice requires equipment capital that solo practitioners rarely access."
+  },
+  "pathology": {
+    "insight": "Diagnostic laboratory partnership or ownership converts pathology from a salaried hospital position into an asset-backed revenue stream. Molecular pathology and liquid biopsy panels command premium rates in oncology workups—revenue centers that hospital laboratories increasingly establish independently of radiology departments.",
+    "shadow_reality": "AI in histopathology is not a future threat—it is in active procurement pipelines at tier-1 diagnostics chains. WHO-graded glioma classification, lymphoma subtyping, and cervical cytology screening are live FDA-cleared deployment targets. The pathologist's defensible role is shifting from pattern recognition to quality arbitration and complex case adjudication. Volume reads, which constitute the majority of caseload, automate first."
+  },
+  "microbiology": {
+    "insight": "NABH accreditation requirements for infection control practitioners create institutionally mandated roles that generate salaried positions independent of clinical volume. Hospital-acquired infection surveillance mandates are regulatory in origin—immune to demand cycles that compress other specialties during economic downturns.",
+    "shadow_reality": "Private practice in microbiology does not exist in any meaningful form in India. Career bifurcates at the postgraduate level into government/academic service and diagnostic chain employment. Neither track offers independent practice economics. Antimicrobial stewardship roles carry institutional authority without proportional income recognition; industry-facing clinical data roles offer income but trade clinical identity for corporate hierarchy. This choice arrives early and is difficult to reverse."
+  },
+  "pharmacology": {
+    "insight": "Clinical pharmacology roles in pharmaceutical companies, CROs, and regulatory consultancies can exceed government academic salaries by 3-5x within five years of industry entry. Medical affairs, regulatory strategy, and phase I-III trial management are accessible exits that require the MD credential specifically—not replaceable by pharmacy or biochemistry degrees in most regulatory frameworks.",
+    "shadow_reality": "The MD Pharmacology is not recognized as a clinical prescribing specialist in any hospital system. Remaining in academia means navigating UGC pay bands and grant competition for shrinking research funding pools. Industry exit provides compensation lift but converts clinical training into a background credential rather than a daily practice identity. The specialty builds expert authority in a domain where that authority is exercised in boardrooms and regulatory submissions, not clinical encounters."
+  },
+  "community-medicine": {
+    "insight": "District Medical Officer and Chief Medical Officer career tracks offer administrative authority over health system operations unavailable to any clinical specialty. NHM, NRHM, and state government absorption provide predictable career progression with pension-backed stability. International health organizations actively recruit MDs in community medicine for program leadership roles that junior clinicians in other specialties do not access until decades later.",
+    "shadow_reality": "Community medicine's geographic mobility is structurally constrained. Government service in this specialty assigns postings by seniority rotation rather than preference—district and block-level deployments in underserved areas are the baseline expectation. Private sector roles equivalent in scope are sparse. The specialty optimizes for population-level impact and institutional security at the explicit cost of income growth and location choice. This tradeoff is not reversible mid-career without significant credential reskilling."
+  },
+  "forensic-medicine": {
+    "insight": "Expert witness positioning in criminal, civil, and insurance litigation generates consultancy income outside government service tracks. Forensic toxicology subspecialization serves both judiciary demand and a growing corporate occupational health and drug testing market. Medico-legal documentation expertise is a billable service that corporate hospitals require but few trained specialists provide.",
+    "shadow_reality": "Forensic medicine in India is almost entirely government-captive at the practice level. Core forensic work—autopsy, toxicological analysis, evidence custody—requires government mortuary access and state appointment. Private hospital medico-legal roles are limited to living examination and documentation, which any clinician can perform. Career advancement follows administrative seniority rather than clinical specialization depth. Courtroom authority is real; financial leverage from it is structurally narrow."
+  },
+  "biochemistry": {
+    "insight": "Biochemistry faculty carry the highest publication-to-competition ratio among pre-clinical subjects—research infrastructure demands are low relative to clinical departments, enabling consistent output. Clinical biochemistry expertise is increasingly relevant in precision medicine contexts, where metabolomic and proteomic data interpretation requires MD-level training that laboratory technicians and PhD biochemists cannot substitute.",
+    "shadow_reality": "The MD Biochemistry in clinical service does not exist in India's hospital system. The credential produces academics, researchers, and laboratory directors—not practitioners who see patients or generate procedure revenue. Income ceiling is publicly legible: UGC pay scales, institution-dependent research allowances. Career satisfaction in Biochemistry correlates strongly with institutional affiliation quality and tolerance for academic pace. NIRF rank of your institution determines research resource access more reliably than any personal skill set."
+  },
+  "anatomy": {
+    "insight": "Anatomy faculty are irreplaceable in the first two years of MBBS training—dissection hall competence cannot be outsourced or automated at the teaching level. Clinical anatomy has an expanding consultation role in imaging-guided intervention planning and surgical anatomy workshops that command premium fees from postgraduate surgical trainees.",
+    "shadow_reality": "NMC curriculum reforms are progressively reducing mandatory dissection hours, compressing the technical premium that experienced anatomists carry. The specialty's professional identity is pedagogical by structure—it produces teachers, not practitioners. Research outputs compete for the same thin pool of anatomy-specific grants. Career advancement is seniority-driven within departments. The specialty offers intellectual depth and stable institutional employment; market-responsive income growth and professional portability are structurally absent."
+  }
+}

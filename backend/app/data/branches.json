@@ -1,0 +1,162 @@
+{
+  "orthopedics": {
+    "display_name": "Orthopedics",
+    "mcc_name": "Orthopaedics",
+    "bfs_name": "Orthopedics",
+    "category": "MS",
+    "content_status": "reviewed",
+    "metrics": { "income": 85, "procedures": 90, "workLife": 45, "superSpec": 75, "prestige": 80 }
+  },
+  "radiology": {
+    "display_name": "Radiology",
+    "mcc_name": "Radiodiagnosis",
+    "bfs_name": "Radiology",
+    "category": "MD",
+    "content_status": "reviewed",
+    "metrics": { "income": 80, "procedures": 65, "workLife": 85, "superSpec": 70, "prestige": 75 }
+  },
+  "general-surgery": {
+    "display_name": "General Surgery",
+    "mcc_name": "General Surgery",
+    "bfs_name": "General Surgery",
+    "category": "MS",
+    "content_status": "reviewed",
+    "metrics": { "income": 75, "procedures": 95, "workLife": 35, "superSpec": 80, "prestige": 85 }
+  },
+  "dermatology": {
+    "display_name": "Dermatology",
+    "mcc_name": "Dermatology & Venereology",
+    "bfs_name": "Dermatology (DVL)",
+    "category": "MD",
+    "content_status": "reviewed",
+    "metrics": { "income": 90, "procedures": 60, "workLife": 95, "superSpec": 40, "prestige": 70 }
+  },
+  "anesthesia": {
+    "display_name": "Anesthesia",
+    "mcc_name": "Anaesthesiology",
+    "bfs_name": "Anesthesiology",
+    "category": "MD",
+    "content_status": "reviewed",
+    "metrics": { "income": 70, "procedures": 70, "workLife": 60, "superSpec": 65, "prestige": 65 }
+  },
+  "pediatrics": {
+    "display_name": "Pediatrics",
+    "mcc_name": "Paediatrics",
+    "bfs_name": "Pediatrics",
+    "category": "MD",
+    "content_status": "reviewed",
+    "metrics": { "income": 65, "procedures": 55, "workLife": 50, "superSpec": 70, "prestige": 75 }
+  },
+  "ophthalmology": {
+    "display_name": "Ophthalmology",
+    "mcc_name": "Ophthalmology",
+    "bfs_name": "Ophthalmology",
+    "category": "MS",
+    "content_status": "reviewed",
+    "metrics": { "income": 88, "procedures": 80, "workLife": 80, "superSpec": 60, "prestige": 72 }
+  },
+  "ent": {
+    "display_name": "ENT",
+    "mcc_name": "Otorhinolaryngology",
+    "bfs_name": "ENT",
+    "category": "MS",
+    "content_status": "reviewed",
+    "metrics": { "income": 78, "procedures": 85, "workLife": 65, "superSpec": 55, "prestige": 68 }
+  },
+  "obgyn": {
+    "display_name": "Obstetrics & Gynecology",
+    "mcc_name": "Obstetrics & Gynaecology",
+    "bfs_name": "OBG",
+    "category": "MS",
+    "content_status": "reviewed",
+    "metrics": { "income": 72, "procedures": 88, "workLife": 40, "superSpec": 65, "prestige": 70 }
+  },
+  "medicine": {
+    "display_name": "General Medicine",
+    "mcc_name": "General Medicine",
+    "bfs_name": "General Medicine",
+    "category": "MD",
+    "content_status": "reviewed",
+    "metrics": { "income": 68, "procedures": 40, "workLife": 45, "superSpec": 85, "prestige": 80 }
+  },
+  "psychiatry": {
+    "display_name": "Psychiatry",
+    "mcc_name": "Psychiatry",
+    "bfs_name": "Psychiatry",
+    "category": "MD",
+    "content_status": "reviewed",
+    "metrics": { "income": 60, "procedures": 20, "workLife": 90, "superSpec": 50, "prestige": 60 }
+  },
+  "emergency-medicine": {
+    "display_name": "Emergency Medicine",
+    "mcc_name": "Emergency Medicine",
+    "bfs_name": "Emergency Medicine",
+    "category": "MD",
+    "content_status": "reviewed",
+    "metrics": { "income": 70, "procedures": 75, "workLife": 35, "superSpec": 45, "prestige": 65 }
+  },
+  "pulmonary-medicine": {
+    "display_name": "Pulmonary Medicine",
+    "mcc_name": "Pulmonary Medicine",
+    "bfs_name": "Pulmonary Medicine",
+    "category": "MD",
+    "content_status": "draft",
+    "metrics": { "income": 50, "procedures": 30, "workLife": 50, "superSpec": 55, "prestige": 60 }
+  },
+  "pathology": {
+    "display_name": "Pathology",
+    "mcc_name": "Pathology",
+    "bfs_name": "Pathology",
+    "category": "Para",
+    "content_status": "draft",
+    "metrics": { "income": 50, "procedures": 40, "workLife": 80, "superSpec": 45, "prestige": 55 }
+  },
+  "microbiology": {
+    "display_name": "Microbiology",
+    "mcc_name": "Microbiology",
+    "bfs_name": "Microbiology",
+    "category": "Para",
+    "content_status": "draft",
+    "metrics": { "income": 40, "procedures": 30, "workLife": 80, "superSpec": 25, "prestige": 45 }
+  },
+  "pharmacology": {
+    "display_name": "Pharmacology",
+    "mcc_name": "Pharmacology",
+    "bfs_name": "Pharmacology",
+    "category": "Para",
+    "content_status": "draft",
+    "metrics": { "income": 40, "procedures": 20, "workLife": 90, "superSpec": 20, "prestige": 40 }
+  },
+  "community-medicine": {
+    "display_name": "Community Medicine",
+    "mcc_name": "Community Medicine",
+    "bfs_name": "Community Medicine (PSM)",
+    "category": "Para",
+    "content_status": "draft",
+    "metrics": { "income": 30, "procedures": 20, "workLife": 80, "superSpec": 30, "prestige": 50 }
+  },
+  "forensic-medicine": {
+    "display_name": "Forensic Medicine",
+    "mcc_name": "Forensic Medicine & Toxicology",
+    "bfs_name": "Forensic Medicine",
+    "category": "Para",
+    "content_status": "draft",
+    "metrics": { "income": 40, "procedures": 40, "workLife": 80, "superSpec": 20, "prestige": 55 }
+  },
+  "biochemistry": {
+    "display_name": "Biochemistry",
+    "mcc_name": "Biochemistry",
+    "bfs_name": "Biochemistry",
+    "category": "Pre",
+    "content_status": "draft",
+    "metrics": { "income": 30, "procedures": 20, "workLife": 90, "superSpec": 15, "prestige": 35 }
+  },
+  "anatomy": {
+    "display_name": "Anatomy",
+    "mcc_name": "Anatomy",
+    "bfs_name": "Anatomy",
+    "category": "Pre",
+    "content_status": "draft",
+    "metrics": { "income": 30, "procedures": 40, "workLife": 90, "superSpec": 15, "prestige": 35 }
+  }
+}

@@ -36,13 +36,38 @@ const ICON_MAP: Record<string, LucideIcon> = {
   BookOpen,
 };
 
-const GRADIENT_MAP: Record<string, string> = {
-  income: "from-emerald-500 to-green-600",
-  procedures: "from-blue-500 to-cyan-600",
-  workLife: "from-rose-500 to-pink-600",
-  superSpec: "from-violet-500 to-purple-600",
-  prestige: "from-amber-500 to-orange-600",
+const HINT_MAP: Record<string, string> = {
+  income: "Earning ceiling over a career",
+  procedures: "Hands-on surgical and clinical work",
+  workLife: "Hours, call burden, sustainability",
+  superSpec: "DM / MCh and fellowship pathways",
+  prestige: "Standing among peers and patients",
 };
+
+function GripDots() {
+  return (
+    <div
+      style={{
+        display: "grid",
+        gridTemplateColumns: "3px 3px",
+        gap: "4px",
+        opacity: 0.4,
+      }}
+    >
+      {Array.from({ length: 6 }).map((_, i) => (
+        <div
+          key={i}
+          style={{
+            width: 3,
+            height: 3,
+            borderRadius: "50%",
+            background: "var(--cream)",
+          }}
+        />
+      ))}
+    </div>
+  );
+}
 
 interface SortableCardProps {
   priority: Priority;
@@ -50,34 +75,70 @@ interface SortableCardProps {
 }
 
 function SortableCard({ priority, index }: SortableCardProps) {
-  const { attributes, listeners, setNodeRef, transform, transition, isDragging } =
-    useSortable({ id: priority.id });
+  const {
+    attributes,
+    listeners,
+    setNodeRef,
+    transform,
+    transition,
+    isDragging,
+  } = useSortable({ id: priority.id });
 
-  const style = {
+  const dndStyle = {
     transform: CSS.Transform.toString(transform),
     transition,
   };
 
   const Icon = ICON_MAP[priority.iconKey] ?? TrendingUp;
-  const gradient = GRADIENT_MAP[priority.id] ?? "from-slate-500 to-slate-600";
+  const isTop = index === 0;
+  const hint = HINT_MAP[priority.id] ?? "";
 
   return (
     <div
       ref={setNodeRef}
-      style={style}
+      style={dndStyle}
       {...attributes}
       {...listeners}
-      className={`group flex items-center gap-5 p-5 rounded-2xl cursor-grab active:cursor-grabbing
-        touch-none select-none transition-all duration-200
-        bg-gradient-to-r ${gradient} shadow-lg
-        ${isDragging ? "opacity-50 scale-95 z-50" : "opacity-100 hover:scale-[1.02] hover:shadow-2xl"}`}
+      className={[
+        "grid items-center",
+        "grid-cols-[auto_26px_1fr_auto] max-[520px]:grid-cols-[auto_1fr_auto]",
+        "gap-[18px] max-[520px]:gap-[14px]",
+        "bg-card border rounded-[10px] px-[18px] py-4",
+        "cursor-grab active:cursor-grabbing touch-none select-none",
+        "transition-[border-color] duration-150",
+        isDragging ? "opacity-50" : "",
+        isTop ? "border-clay" : "border-line hover:border-line-strong",
+      ]
+        .filter(Boolean)
+        .join(" ")}
     >
-      <div className="text-4xl font-black w-14 h-14 flex items-center justify-center bg-white/25 backdrop-blur-sm rounded-xl group-hover:bg-white/35 transition-colors flex-shrink-0">
+      {/* Rank numeral */}
+      <div
+        className={`font-display font-normal text-[30px] tabular-nums w-7 text-center leading-none ${
+          isTop ? "text-clay" : "text-sage"
+        }`}
+        style={{ fontVariantNumeric: "tabular-nums" }}
+      >
         {index + 1}
       </div>
-      <Icon className="w-7 h-7 flex-shrink-0" />
-      <div className="flex-1 font-bold text-lg">{priority.label}</div>
-      <div className="text-3xl opacity-50 group-hover:opacity-100 transition-opacity">⋮⋮</div>
+
+      {/* Icon (hidden on mobile) */}
+      <div className="text-cream-soft flex items-center max-[520px]:hidden">
+        <Icon size={22} strokeWidth={1.5} />
+      </div>
+
+      {/* Name + hint */}
+      <div>
+        <div className="font-semibold text-base tracking-[-0.01em] text-cream leading-snug">
+          {priority.label}
+        </div>
+        {hint && (
+          <div className="text-[13px] text-cream-soft mt-[1px]">{hint}</div>
+        )}
+      </div>
+
+      {/* Drag handle */}
+      <GripDots />
     </div>
   );
 }
@@ -88,7 +149,11 @@ interface PriorityRankerProps {
   onNext: () => void;
 }
 
-export default function PriorityRanker({ priorities, onChange, onNext }: PriorityRankerProps) {
+export default function PriorityRanker({
+  priorities,
+  onChange,
+  onNext,
+}: PriorityRankerProps) {
   const sensors = useSensors(
     useSensor(PointerSensor),
     useSensor(TouchSensor, {
@@ -109,30 +174,61 @@ export default function PriorityRanker({ priorities, onChange, onNext }: Priorit
   }
 
   return (
-    <div className="bg-gradient-to-br from-slate-900/90 to-slate-800/90 backdrop-blur-xl rounded-3xl p-8 md:p-10 border border-cyan-500/30 shadow-2xl">
-      <h2 className="text-3xl font-bold mb-2 bg-gradient-to-r from-cyan-300 to-purple-300 bg-clip-text text-transparent">
-        What drives your decision?
-      </h2>
-      <p className="text-cyan-200/80 mb-8 text-lg">
-        Drag to rank your priorities — we'll reverse-engineer the perfect match
+    <div>
+      {/* Eyebrow */}
+      <div className="text-[12px] font-semibold uppercase tracking-[0.1em] text-clay mb-[14px]">
+        Step 1 of 3
+      </div>
+
+      {/* Heading */}
+      <h1 className="font-display font-normal text-[40px] max-[520px]:text-[31px] leading-[1.05] tracking-[-0.02em] text-cream mb-[14px]">
+        First, what do you{" "}
+        <em className="italic text-sage not-italic" style={{ fontStyle: "italic" }}>
+          actually
+        </em>{" "}
+        want?
+      </h1>
+
+      {/* Lede */}
+      <p className="text-[16px] text-cream-soft mb-[34px] max-w-[46ch] leading-[1.55]">
+        Rank these five factors from most to least important. Your order decides
+        how each specialty is scored — no two aspirants get the same answer.
       </p>
 
-      <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
-        <SortableContext items={priorities.map((p) => p.id)} strategy={verticalListSortingStrategy}>
-          <div className="space-y-4">
+      {/* Sortable list */}
+      <DndContext
+        sensors={sensors}
+        collisionDetection={closestCenter}
+        onDragEnd={handleDragEnd}
+      >
+        <SortableContext
+          items={priorities.map((p) => p.id)}
+          strategy={verticalListSortingStrategy}
+        >
+          <div className="flex flex-col gap-[10px]">
             {priorities.map((priority, index) => (
-              <SortableCard key={priority.id} priority={priority} index={index} />
+              <SortableCard
+                key={priority.id}
+                priority={priority}
+                index={index}
+              />
             ))}
           </div>
         </SortableContext>
       </DndContext>
 
-      <button
-        onClick={onNext}
-        className="w-full mt-10 bg-gradient-to-r from-cyan-500 via-teal-500 to-purple-600 hover:from-cyan-400 hover:via-teal-400 hover:to-purple-500 text-white font-bold text-lg py-5 rounded-2xl transition-all transform hover:scale-[1.02] hover:shadow-2xl shadow-lg"
-      >
-        Continue to Branch Selection →
-      </button>
+      {/* Footer */}
+      <div className="flex items-center justify-between gap-4 mt-8 flex-wrap">
+        <p className="text-[13px] text-cream-soft">
+          Drag to reorder · your top factor carries the most weight
+        </p>
+        <button
+          onClick={onNext}
+          className="bg-clay hover:bg-clay-hover text-clay-ink font-semibold text-[15px] px-[26px] py-[13px] rounded-[8px] transition-[background-color] duration-150"
+        >
+          Continue
+        </button>
+      </div>
     </div>
   );
 }

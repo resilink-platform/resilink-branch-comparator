@@ -10,11 +10,7 @@ interface BranchSelectorProps {
   onBack: () => void;
 }
 
-const LABELS = [
-  "Branch 1 (Primary Consideration)",
-  "Branch 2",
-  "Branch 3",
-];
+const LABELS = ["Branch 1", "Branch 2", "Branch 3"];
 
 const CATEGORY_LABELS: Record<string, string> = {
   MS: "MS Surgical",
@@ -47,33 +43,44 @@ export default function BranchSelector({
   })).filter((g) => g.branches.length > 0);
 
   return (
-    <div className="bg-gradient-to-br from-slate-900/90 to-slate-800/90 backdrop-blur-xl rounded-3xl p-8 md:p-10 border border-cyan-500/30 shadow-2xl">
-      <h2 className="text-3xl font-bold mb-2 bg-gradient-to-r from-cyan-300 to-purple-300 bg-clip-text text-transparent">
-        Which branches are you weighing?
-      </h2>
-      <p className="text-cyan-200/80 mb-8 text-lg">
-        Select 3 specialties to compare head-to-head
+    <div>
+      {/* Eyebrow */}
+      <div className="text-[12px] font-semibold uppercase tracking-[0.1em] text-clay mb-[14px]">
+        Step 2 of 3
+      </div>
+
+      {/* Heading */}
+      <h1 className="font-display font-normal text-[40px] max-[520px]:text-[31px] leading-[1.05] tracking-[-0.02em] text-cream mb-[14px]">
+        Which three are you weighing?
+      </h1>
+
+      <p className="text-[16px] text-cream-soft mb-[34px] max-w-[46ch] leading-[1.55]">
+        Select 3 specialties to compare head-to-head.
       </p>
 
-      <div className="space-y-5">
+      <div className="flex flex-col gap-5">
         {([0, 1, 2] as const).map((idx) => (
           <div key={idx}>
-            <label className="block text-sm font-bold mb-2 text-cyan-300 uppercase tracking-wide">
+            <label className="block text-[12px] font-semibold uppercase tracking-[0.1em] text-clay mb-2">
               {LABELS[idx]}
             </label>
             <select
               value={selected[idx]}
               onChange={(e) => handleChange(idx, e.target.value)}
-              className="w-full bg-slate-800/80 border-2 border-cyan-500/40 rounded-2xl px-5 py-4 text-white text-lg font-medium focus:outline-none focus:ring-4 focus:ring-cyan-400/50 focus:border-cyan-400 transition-all"
+              className="w-full bg-card border border-line text-cream rounded-[8px] px-4 py-3 text-base transition-[border-color] duration-150 focus:outline-none focus:border-clay"
+              style={{ colorScheme: "dark" }}
             >
-              <option value="">Select a specialty...</option>
+              <option value="">Select a specialty…</option>
               {grouped.map((group) => (
                 <optgroup key={group.category} label={group.label}>
                   {group.branches.map((branch) => (
                     <option
                       key={branch.id}
                       value={branch.id}
-                      disabled={selected.includes(branch.id) && selected[idx] !== branch.id}
+                      disabled={
+                        selected.includes(branch.id) &&
+                        selected[idx] !== branch.id
+                      }
                     >
                       {branch.label}
                     </option>
@@ -85,19 +92,19 @@ export default function BranchSelector({
         ))}
       </div>
 
-      <div className="flex gap-4 mt-10">
+      <div className="flex gap-4 mt-8">
         <button
           onClick={onBack}
-          className="flex-1 bg-slate-700/80 hover:bg-slate-600/80 text-white font-bold text-lg py-5 rounded-2xl transition-all backdrop-blur-sm"
+          className="flex-1 border border-line-strong text-cream rounded-[8px] py-[13px] font-semibold text-[15px] hover:border-clay transition-[border-color] duration-150"
         >
-          ← Adjust Priorities
+          Back
         </button>
         <button
           onClick={onNext}
           disabled={!canContinue}
-          className="flex-1 bg-gradient-to-r from-cyan-500 via-teal-500 to-purple-600 hover:from-cyan-400 hover:via-teal-400 hover:to-purple-500 disabled:from-slate-700 disabled:to-slate-700 disabled:cursor-not-allowed text-white font-bold text-lg py-5 rounded-2xl transition-all transform hover:scale-[1.02] shadow-lg hover:shadow-2xl"
+          className="flex-1 bg-clay hover:bg-clay-hover disabled:opacity-40 disabled:cursor-not-allowed text-clay-ink font-semibold text-[15px] py-[13px] rounded-[8px] transition-[background-color] duration-150"
         >
-          Generate Reality Check 🎯
+          Continue
         </button>
       </div>
     </div>

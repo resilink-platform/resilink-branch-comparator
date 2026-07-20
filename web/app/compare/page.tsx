@@ -9,7 +9,7 @@ import ResultsView from "@/components/ResultsView";
 
 type Step = 1 | 2 | 3;
 
-const STEP_LABELS = ["Priorities", "Branches", "Reality Check"];
+const STEP_LABELS = ["Priorities", "Branches", "Reality check"];
 
 export default function ComparePage() {
   const [step, setStep] = useState<Step>(1);
@@ -54,51 +54,30 @@ export default function ComparePage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-teal-950 to-slate-950 text-white p-4">
-      <div className="max-w-5xl mx-auto">
-        {/* Header */}
-        <div className="text-center mb-8 pt-8">
-          <div className="inline-flex items-center gap-3 mb-4">
-            <div className="relative">
-              <div className="w-16 h-16 bg-gradient-to-br from-cyan-400 via-teal-300 to-purple-500 rounded-2xl flex items-center justify-center transform rotate-3">
-                <span className="text-3xl font-black text-slate-900">R</span>
-              </div>
-              <div className="absolute -top-1 -right-1 w-4 h-4 bg-cyan-400 rounded-full" />
-              <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-purple-500 rounded-full" />
-            </div>
-            <div className="text-left">
-              <div className="text-3xl font-black tracking-tight bg-gradient-to-r from-cyan-400 via-teal-300 to-purple-400 bg-clip-text text-transparent">
-                RESILINK
-              </div>
-              <div className="text-xs text-cyan-300 tracking-widest font-semibold">
-                RESIDENTS INTELLIGENCE NETWORK
-              </div>
-            </div>
+    <div className="min-h-screen bg-bg text-cream">
+      <div className="max-w-[640px] mx-auto px-5 pb-16">
+        {/* Masthead */}
+        <div className="flex items-baseline justify-between border-b border-line py-4 mb-10">
+          <div className="font-display font-semibold text-[19px] tracking-[-0.01em] text-cream">
+            Resilink<span className="text-clay">.</span>
           </div>
-          <h1 className="text-5xl md:text-6xl font-black mb-3 bg-gradient-to-r from-cyan-300 via-teal-200 to-purple-300 bg-clip-text text-transparent leading-tight">
+          <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-sage">
             Branch Reality Score
-          </h1>
-          <p className="text-lg text-cyan-200/90 font-light">
-            Discover which specialty truly aligns with your priorities—and what nobody tells you
-          </p>
+          </div>
         </div>
 
-        {/* Progress Bar */}
-        <div className="flex gap-3 mb-10">
+        {/* Progress steps */}
+        <div className="flex gap-2 mb-9">
           {([1, 2, 3] as Step[]).map((s) => (
-            <div key={s} className="flex-1 flex flex-col gap-1">
+            <div key={s} className="flex-1">
               <div
-                className={`h-2.5 rounded-full transition-all duration-500 ${
-                  s < step
-                    ? "bg-gradient-to-r from-cyan-400 to-purple-500"
-                    : s === step
-                      ? "bg-gradient-to-r from-cyan-400 to-purple-500 animate-pulse"
-                      : "bg-slate-800"
+                className={`h-[3px] rounded-sm transition-colors duration-300 ${
+                  s <= step ? "bg-clay" : "bg-line"
                 }`}
               />
               <div
-                className={`text-xs font-semibold text-center transition-colors ${
-                  s <= step ? "text-cyan-300" : "text-slate-600"
+                className={`mt-2 text-[11px] font-semibold uppercase tracking-[0.08em] transition-colors duration-300 ${
+                  s <= step ? "text-clay" : "text-cream-soft"
                 }`}
               >
                 {STEP_LABELS[s - 1]}
@@ -108,15 +87,13 @@ export default function ComparePage() {
         </div>
 
         {error && (
-          <div className="mb-6 bg-red-900/40 border border-red-500/50 rounded-2xl p-4 text-red-300 text-center">
+          <div className="mb-6 bg-card border border-line rounded-[10px] p-4 text-cream-soft text-center text-sm">
             {error}
           </div>
         )}
 
         {priorities.length === 0 && !error && (
-          <div className="text-center text-cyan-300 py-20 text-xl animate-pulse">
-            Loading…
-          </div>
+          <div className="text-center text-cream-soft py-20 text-base">Loading…</div>
         )}
 
         {priorities.length > 0 && (
@@ -142,15 +119,13 @@ export default function ComparePage() {
             {step === 3 && results && (
               <ResultsView data={results} onReset={handleReset} />
             )}
-
-            {loading && (
-              <div className="fixed inset-0 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center z-50">
-                <div className="text-cyan-300 text-2xl animate-pulse font-bold">
-                  Calculating your reality…
-                </div>
-              </div>
-            )}
           </>
+        )}
+
+        {loading && (
+          <div className="fixed inset-0 bg-bg/90 flex items-center justify-center z-50">
+            <div className="text-cream-soft text-base">Calculating your reality…</div>
+          </div>
         )}
       </div>
     </div>

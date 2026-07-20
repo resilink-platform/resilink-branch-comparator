@@ -1,6 +1,6 @@
 "use client";
 
-import { MessageCircle, Share2 } from "lucide-react";
+import { MessageCircle, Share2, Download } from "lucide-react";
 import type { CompareResponse } from "@/lib/types";
 import ResultCard from "./ResultCard";
 
@@ -14,8 +14,8 @@ export default function ResultsView({ data, onReset }: ResultsViewProps) {
     const top = data.results[0];
     const text =
       `Just discovered ${top.label} is a ${top.score}/100 match for my career goals ` +
-      `using Resilink's Branch Reality Score 🎯\n\n` +
-      `The Shadow Reality hit different: "${top.shadowReality.substring(0, 100)}..."\n\n` +
+      `using Resilink's Branch Reality Score.\n\n` +
+      `The Shadow Reality: "${top.shadowReality.substring(0, 100)}..."\n\n` +
       `Check your match: resilink.co.in/compare`;
 
     if (typeof navigator !== "undefined" && navigator.share) {
@@ -27,68 +27,75 @@ export default function ResultsView({ data, onReset }: ResultsViewProps) {
     }
   }
 
+  function handleDownload() {
+    window.print();
+  }
+
   return (
-    <div className="space-y-6">
-      <div className="text-center bg-gradient-to-r from-slate-900/90 to-slate-800/90 backdrop-blur-xl rounded-3xl p-6 border border-cyan-500/30">
-        <h2 className="text-3xl md:text-4xl font-black mb-2 bg-gradient-to-r from-cyan-300 via-teal-200 to-purple-300 bg-clip-text text-transparent">
-          YOUR BRANCH REALITY CHECK
-        </h2>
-        <p className="text-cyan-200/80 text-lg">
+    <div className="flex flex-col gap-5">
+      {/* Header block */}
+      <div className="mb-1">
+        <div className="text-[12px] font-semibold uppercase tracking-[0.1em] text-clay mb-3">
+          Your reality check
+        </div>
+        <h1 className="font-display font-normal text-[40px] max-[520px]:text-[31px] leading-[1.05] tracking-[-0.02em] text-cream mb-3">
+          Your branch reality
+        </h1>
+        <p className="text-base text-cream-soft">
           Ranked by:{" "}
-          <span className="font-bold text-cyan-300">{data.topPriorityLabel}</span>{" "}
-          (your #1 priority)
+          <span className="text-clay font-semibold">{data.topPriorityLabel}</span>
         </p>
       </div>
 
+      {/* Result cards */}
       {data.results.map((result) => (
         <ResultCard key={result.id} result={result} />
       ))}
 
-      {/* Action Buttons */}
-      <div className="grid md:grid-cols-2 gap-4 mt-8">
+      {/* Action buttons */}
+      <div className="grid md:grid-cols-2 gap-3 pt-2">
         <button
           onClick={handleShare}
-          className="flex items-center justify-center gap-3 bg-gradient-to-r from-green-600 to-emerald-700 hover:from-green-500 hover:to-emerald-600 text-white font-bold text-lg py-5 rounded-2xl transition-all transform hover:scale-[1.02] shadow-lg hover:shadow-2xl"
+          className="flex items-center justify-center gap-2 border border-line-strong text-cream rounded-[8px] py-[13px] px-5 font-semibold text-[15px] hover:border-clay transition-[border-color] duration-150"
         >
-          <Share2 className="w-6 h-6" />
+          <Share2 size={18} strokeWidth={1.5} />
           Share on WhatsApp
         </button>
-        <a
-          href="https://resilink.co.in/sessions"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-3 bg-gradient-to-r from-cyan-600 to-blue-700 hover:from-cyan-500 hover:to-blue-600 text-white font-bold text-lg py-5 rounded-2xl transition-all transform hover:scale-[1.02] shadow-lg hover:shadow-2xl"
+        <button
+          onClick={handleDownload}
+          className="flex items-center justify-center gap-2 border border-line-strong text-cream rounded-[8px] py-[13px] px-5 font-semibold text-[15px] hover:border-clay transition-[border-color] duration-150"
         >
-          <MessageCircle className="w-6 h-6" />
-          Book Branch Compass (₹499)
-        </a>
+          <Download size={18} strokeWidth={1.5} />
+          Download report
+        </button>
       </div>
 
-      {/* CTA */}
-      <div className="bg-gradient-to-r from-purple-600 via-pink-600 to-purple-600 rounded-3xl p-8 text-center shadow-2xl border border-purple-400/30">
-        <div className="text-2xl md:text-3xl font-black mb-3 text-white">
-          Still navigating the trade-offs?
-        </div>
-        <p className="text-purple-100/90 mb-6 text-lg font-light max-w-2xl mx-auto">
-          Book a Branch Compass session with a current PG resident who chose this specialty. Get
+      {/* CTA block */}
+      <div className="border border-line rounded-[10px] p-6">
+        <h2 className="font-display font-normal text-[28px] leading-tight text-cream mb-3">
+          Book Branch Compass
+        </h2>
+        <p className="text-cream-soft text-base mb-5 max-w-[46ch] leading-[1.55]">
+          Book a session with a current PG resident who chose this specialty. Get
           personalized guidance beyond what data can tell you.
         </p>
         <a
           href="https://resilink.co.in/sessions"
           target="_blank"
           rel="noopener noreferrer"
-          className="bg-white text-purple-600 hover:bg-purple-50 font-bold text-lg py-4 px-10 rounded-2xl transition-all inline-flex items-center gap-3 shadow-xl hover:shadow-2xl transform hover:scale-105"
+          className="inline-flex items-center gap-2 bg-clay hover:bg-clay-hover text-clay-ink font-semibold text-[15px] px-[26px] py-[13px] rounded-[8px] transition-[background-color] duration-150"
         >
-          <MessageCircle className="w-6 h-6" />
-          Book Branch Compass (₹499)
+          <MessageCircle size={18} strokeWidth={1.5} />
+          Book a session · &#8377;499
         </a>
       </div>
 
+      {/* Ghost reset */}
       <button
         onClick={onReset}
-        className="w-full bg-slate-800/80 hover:bg-slate-700/80 text-white font-bold text-lg py-4 rounded-2xl transition-all backdrop-blur-sm"
+        className="w-full text-cream-soft text-base py-3 hover:underline underline-offset-4 transition-all"
       >
-        ← Start New Comparison
+        Start new comparison
       </button>
     </div>
   );
